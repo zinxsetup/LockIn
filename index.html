@@ -21,8 +21,8 @@
 <footer class="footer"><span>LOCKIN / BUILD YOUR MOMENTUM</span><span>SYNCED TO YOUR ACCOUNT</span></footer></main></div><div class="toast" id="toast">Saved</div>
 <script>
 // Add your Supabase project URL and anon/public key below. Never put a service-role key here.
-const SUPABASE_URL='YOUR_SUPABASE_URL';
-const SUPABASE_ANON_KEY='YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL='https://osnimdfrcglpkuyoanbw.supabase.co';
+const SUPABASE_ANON_KEY='sb_publishable_yoa50PZ30wtLq-fRBpihbQ_tWvtsnxw';
 const configured=SUPABASE_URL.startsWith('https://')&&!SUPABASE_ANON_KEY.startsWith('YOUR_')&&!!window.supabase;
 const client=configured?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
 const $=s=>document.querySelector(s);let mode='login',user=null,tasks=[],rhythm=[],filter='all',focusSeconds=1500,focusRunning=false,focusElapsed=0,timerInterval=null;
